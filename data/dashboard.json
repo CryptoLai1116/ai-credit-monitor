@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03 00:54 TST（自動更新）",
+  "updatedAt": "2026-12-04 05:03 TST（自動更新）",
   "headline": "Broad credit 尚穩，AI long-duration funding cost 成為新焦點",
   "headlineNote": "除了 CDS / OAS，新增 AI Debt Duration Supply：發債額、20Y+ 佔比、duration-weighted issuance、長債 NIC，以及 10Y/30Y nominal / real yields。",
   "traffic": "黃燈",
@@ -426,25 +426,25 @@
   "divergence": [
     {
       "company": "Oracle",
-      "equity5d": "-2.3%",
+      "equity5d": "+3.7%",
       "cds5d": "+12bp",
-      "relativeQQQ": "-6.8%",
-      "state": "riskoff",
-      "label": "股跌、CDS 升",
+      "relativeQQQ": "-2.4%",
+      "state": "warning",
+      "label": "股漲、CDS 升",
       "interpretation": "債市仍擔心槓桿與未來發債"
     },
     {
       "company": "Google",
-      "equity5d": "+5.2%",
+      "equity5d": "+6.8%",
       "cds5d": "+7bp",
-      "relativeQQQ": "+0.7%",
+      "relativeQQQ": "+0.8%",
       "state": "warning",
       "label": "股漲、CDS 升",
       "interpretation": "供給與長期 capex 承諾仍被重定價"
     },
     {
       "company": "Amazon",
-      "equity5d": "+4.3%",
+      "equity5d": "+5.9%",
       "cds5d": "+5bp",
       "relativeQQQ": "-0.2%",
       "state": "warning",
@@ -453,9 +453,9 @@
     },
     {
       "company": "Meta",
-      "equity5d": "+9.6%",
+      "equity5d": "+2.9%",
       "cds5d": "+3bp",
-      "relativeQQQ": "+5.1%",
+      "relativeQQQ": "-3.1%",
       "state": "warning",
       "label": "股漲、CDS 升",
       "interpretation": "風險偏好與 AI ROIC 疑慮並存"
